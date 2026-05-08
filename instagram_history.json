@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-05-01 10:00:00",
+    "followings": [
+      "sample_user_a",
+      "sample_user_b",
+      "sample_brand"
+    ],
+    "followers": [
+      "sample_user_a",
+      "sample_user_c"
+    ]
+  },
+  {
+    "date": "2026-05-08 10:00:00",
+    "followings": [
+      "sample_user_a",
+      "sample_user_b",
+      "sample_user_d"
+    ],
+    "followers": [
+      "sample_user_a",
+      "sample_user_c",
+      "sample_user_e"
+    ]
+  }
+]
